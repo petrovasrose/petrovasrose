@@ -1,4 +1,7 @@
 <div align="center"><img src="./Untitled578_20261231112005.png" height="200" width="800">
+  
+  <div align="center"><img src="https://readme-typing-svg.demolab.com?font=Creepster&size=50&duration=3000&pause=1000&color=#8B0000&center=true&vCenter=true&width=435&lines=KATERINA+PETROVA"/></p> 
+   
 <table>
   <tr>
     <td width="40%" align="center">
@@ -25,3 +28,5 @@
    
   </details>
   <img src="./Untitled579_20261231112025.png" width="300">
+  </table>
+  
