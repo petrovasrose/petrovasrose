@@ -24,6 +24,7 @@
   
   <details>
     <summary>literally me</summary>
+     also <a href="https://github.com/pt-everypony">@pt-everypony</a>'s one and only Katerina petrova, also known as katherin pierce.
  <img width="500" height="282" alt="image" src="https://github.com/user-attachments/assets/1fd5b48d-63a7-4922-96d0-8189f73bc8f8" /> wow look it's me
    
   </details>
